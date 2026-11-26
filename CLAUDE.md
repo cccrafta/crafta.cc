@@ -79,6 +79,7 @@ bank/
 │   └── Cache/      # Raw article inventories from research sessions
 ├── Posts/          # All post stages: draft → review → published
 ├── Feeds/          # Feed briefings (daily/weekly/on-demand)
+├── Reading/        # Books and essays for wider view (philosophy, aesthetics); index: Reading List.md
 ├── Sources/
 │   ├── Publications/  # Notes on each feed source
 │   ├── People/        # Artisans, designers, experts
